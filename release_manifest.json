@@ -1,0 +1,27 @@
+{
+  "version": "v1.0",
+  "game": "Omega Boost (Japan) (En,Ja) SCPS-10020",
+  "patches": [
+    {
+      "xdelta": "Omega_Boost_KO_v1.0.xdelta",
+      "xdelta_hash": {
+        "size": 261329,
+        "md5": "b7b5e0874f6f3edf4bd5212c301de212",
+        "sha1": "c5c8130f0a0e1dd14d073ebe1e9db07ef3d3abbc",
+        "sha256": "9b413f41416fb3f6301f76f5063887e646651b787821320c41d70c8e09ccab5c"
+      },
+      "source": {
+        "size": 612604272,
+        "md5": "bf606cd4237e8f6ce013d17974508b6f",
+        "sha1": "5387a5436f38fa9c6e4755862307ac7c1aa1da2e",
+        "sha256": "2e983e28bb2cc1173202c6147f33ca352d15c590a3319981bf8f6504fd65378b"
+      },
+      "result": {
+        "size": 612604272,
+        "md5": "2bf0ca1f8511b9509bf733bd1aa2bbd1",
+        "sha1": "e5a08fbcee3169bce2d04e23fbed0b4be0adeb31",
+        "sha256": "32165c11f588f5c45b3a23777669594c747642d700cd7720faad36d7877df7ed"
+      }
+    }
+  ]
+}
